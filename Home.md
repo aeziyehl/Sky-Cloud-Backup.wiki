@@ -8,7 +8,7 @@ A Minecraft Backup that supports both Bedrock and Java. It is easy to backup you
 
 # Feature Overview
 
-- Backup Your World/s. It suppors Both Bedrock and Java.
+- Backup Your World/s. It supports Both Bedrock and Java.
 - Make it yours, by customizing it on the Personalization panel.
 - Continue what you're doing, using Always on top checkbox.
 - Save it later, using Minimize to tray Check box.
