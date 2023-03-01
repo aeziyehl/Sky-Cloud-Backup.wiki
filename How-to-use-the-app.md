@@ -14,3 +14,16 @@
 11. Reset = It Resets the app to its default Settings.
 12. Editions = It is were you Select between Bedrock and Java.
 13. Backup now = It  Backup your World/s.
+
+![wiki-a1_Alpha_0 41](https://user-images.githubusercontent.com/100028421/222153439-1fd82152-680a-45c0-8b66-ac6b276d801e.png)
+14. Backup name = set the name of the backup file
+15. Default Name = It Enable/Disables custom backup naming
+16. for Bedrock = it specifically sets the name for a edition
+17. Editions = It is were you Select between Bedrock and Java.
+Theme Colors = It changes the Color Appearance
+18. Deep Purple
+19. Orange
+20. Amber
+21. Upload the backup = It Enable/Disables backup to uploaded to Google Drive
+22. Sign in to your Google Account = to be upload to Google Drive
+(requires you to sign in to your Google Account )
